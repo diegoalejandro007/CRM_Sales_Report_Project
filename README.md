@@ -518,4 +518,4 @@ I am available for freelance projects, professional collaborations, and Data Ana
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/diego-ballesteros-44b606392)
 - **GitHub:** [Explore my projects](https://github.com/diegoalejandro007)
-- **Email:** diegoalejandrobb1@gmail.com
+- **Email:** diego.ballesteros.analytics@gmail.com
